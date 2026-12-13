@@ -36,10 +36,25 @@
   </header>
   <main>
     <h1>One conversation, three interfaces.</h1>
-    <video controls playsinline preload="metadata" poster="FreehandR-poster.jpg" aria-label="FreehandR session demo">
+    <video controls muted playsinline preload="metadata" poster="FreehandR-poster.jpg" aria-label="FreehandR session demo">
       <source src="FreehandR-demo.mp4" type="video/mp4">
       <a href="FreehandR-demo.mp4">Download the demo</a>
     </video>
+    <script>
+      const video = document.querySelector('video');
+      const motion = matchMedia('(prefers-reduced-motion: reduce)');
+      function updatePlayback() {
+        video.loop = !motion.matches;
+        if (motion.matches) {
+          video.pause();
+        } else {
+          // Browser policies may require the viewer to press Play.
+          video.play().catch(() => {});
+        }
+      }
+      motion.addEventListener('change', updatePlayback);
+      updatePlayback();
+    </script>
     <footer>
       <span>26 seconds · No audio · Scripted replies in a real FreehandR session</span>
       <a href="FreehandR-demo.mp4" download>Download MP4 · 1080p</a>
