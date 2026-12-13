@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One conversation, three interfaces · FreehandR</title>
+  <meta name="description" content="Watch a coding session move from the terminal to the Mac app and the browser in 26 seconds.">
+  <meta property="og:title" content="FreehandR · One conversation, three interfaces">
+  <meta property="og:image" content="https://xanawer.github.io/FreehandR-releases/demo/FreehandR-poster.jpg">
+  <meta property="og:type" content="video.other">
+  <meta property="og:video" content="https://xanawer.github.io/FreehandR-releases/demo/FreehandR-demo.mp4">
+  <meta property="og:video:type" content="video/mp4">
+  <meta property="og:video:width" content="1920">
+  <meta property="og:video:height" content="1080">
+  <style>
+    :root { color-scheme:dark; background:#111014; color:#faf7f4; font:16px/1.55 system-ui, sans-serif; }
+    body { width:min(1120px,92%); margin:0 auto; padding:1.6rem 0 3rem; }
+    header,nav,footer { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:1rem; }
+    header img { width:clamp(115px,20vw,192px); display:block; }
+    a,summary { color:#ffae79; text-underline-offset:.22em; }
+    a:hover,summary:hover { color:white; }
+    nav a { text-decoration:none; font-weight:550; }
+    h1 { font-size:clamp(1.7rem,4.1vw,3.5rem); line-height:1.1; letter-spacing:-.045em; margin:1em 0 .55em; }
+    video { display:block; width:100%; aspect-ratio:16/9; background:#121115; border-radius:14px; outline:1px solid #433133; }
+    footer { font-size:.92rem; margin:1.2rem 0; color:#cec7c4; }
+    summary { cursor:pointer; }
+    details { max-width:46rem; }
+    li { padding:.45rem 0; }
+    @media(max-width:480px) { nav {font-size:.9rem;} footer {gap:.4rem;} }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="../"><img src="wordmark.svg" alt="FreehandR"></a>
+    <nav><a href="https://github.com/Xanawer/FreehandR">GitHub</a><a href="../">Downloads ↗</a></nav>
+  </header>
+  <main>
+    <h1>One conversation, three interfaces.</h1>
+    <video controls playsinline preload="metadata" poster="FreehandR-poster.jpg" aria-label="FreehandR session demo">
+      <source src="FreehandR-demo.mp4" type="video/mp4">
+      <a href="FreehandR-demo.mp4">Download the demo</a>
+    </video>
+    <footer>
+      <span>26 seconds · No audio · Scripted replies in a real FreehandR session</span>
+      <a href="FreehandR-demo.mp4" download>Download MP4 · 1080p</a>
+    </footer>
+    <details>
+      <summary>Read the demo transcript</summary>
+      <ol>
+        <li><b>Terminal, 0:02.</b> “Why do my note tags change order?” FreehandR reads <code>tags.py</code> and finds that <code>sorted(set(tags))</code> sorts the tags alphabetically.</li>
+        <li><b>Mac app, 0:09.</b> “Keep the first occurrence instead.” In the same session, FreehandR changes the function to <code>return list(dict.fromkeys(tags))</code>.</li>
+        <li><b>Browser, 0:16.</b> “Test it with rust, cli, rust.” The test passes: the result is <b>rust, cli</b>, in that order.</li>
+      </ol>
+    </details>
+  </main>
+</body>
+</html>

@@ -2,6 +2,9 @@
 
 FreehandR is a coding agent with a native Mac window, a terminal interface and a local browser interface.
 
+[Watch the demo](https://xanawer.github.io/FreehandR-releases/demo/): start in the terminal,
+edit in the Mac app and test in the browser.
+
 **[Get the latest release](https://github.com/Xanawer/FreehandR-releases/releases/latest)** ·
 [All versions and release notes](https://github.com/Xanawer/FreehandR-releases/releases)
 
