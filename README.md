@@ -8,6 +8,17 @@ edit in the Mac app and test in the browser.
 **[Get the latest release](https://github.com/Xanawer/FreehandR-releases/releases/latest)** ·
 [All versions and release notes](https://github.com/Xanawer/FreehandR-releases/releases)
 
+## Install with Homebrew (Apple Silicon, macOS 13+)
+
+```sh
+brew install --cask Xanawer/apps/freehand-rust
+freehandr --version
+```
+
+This installs the Mac app and the `freehandr` command. To upgrade, quit the app and run `brew upgrade --cask freehand-rust`.
+
+## Install a specific version or download manually
+
 Choose a version, then download the file for your platform **and `SHA256SUMS`** from that same release.
 Use a new folder for each version. The release notes include the exact commands for that build.
 
